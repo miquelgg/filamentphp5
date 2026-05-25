@@ -84,3 +84,4 @@ Here are some specific things to poke at if you're learning Filament:
 | Global search | Press Cmd+K anywhere |
 | Keyboard shortcuts | Cmd+Shift+P to quick-publish a post |
 | Navigation badges | Check sidebar counts on orders, leave requests, and expenses |
+# filamentphp5
